@@ -1,0 +1,95 @@
+body{
+    font-family: "Arial" !important; 
+    text-decoration: none;
+    font-size: 1px;
+
+}
+.responsive-text {
+  font-weight: bold;
+  font-size: 6vw; /* Cambia el tamaño del texto proporcional al ancho de la pantalla */
+}
+
+.responsive-text2 {
+  font-size: 4vw; /* Cambia el tamaño del texto proporcional al ancho de la pantalla */
+}
+/* EFECTOS TEXTO BANNER*/
+    .texto-banner {
+        font-size: 5em;
+        font-weight: bold;
+        color: transparent;
+        background: url("./imagenes/efecto-texto-banner.svg") repeat-x #e0eef7;
+        background-position-x: 0%;
+        background-position-y: 0%;
+        background-size: auto;
+        background-clip: border-box;
+        -webkit-background-clip: text;
+        background-clip: text;
+        background-size: 200% 100%;
+        background-position-x: 0;
+        background-position-y: 2em;
+        -webkit-transition: background-position-y 0.6s ease;
+        transition: background-position-y 0.6s ease;
+        -webkit-animation: waveAnimation 4s infinite linear;
+        animation: waveAnimation 4s infinite linear;
+        animation-play-state: running;
+        -webkit-animation-play-state: paused;
+        animation-play-state: paused;
+      }
+      
+      .texto-banner:hover {
+        background-position-x: 0;
+        background-position-y: 0;
+        -webkit-animation-play-state: running;
+        animation-play-state: running;
+      }
+      
+      @keyframes waveAnimation{
+        from {
+          background-position-x: 0%;
+        }
+        to {
+          background-position-x: 200%;
+        }
+      }
+
+/* EFECTO SERVICIOS*/
+  .servicios{
+    position: relative;
+    z-index: 10;
+    font-weight: bold;
+    font-size: 4em;
+    margin-top: -0.75em;
+    
+  }
+
+  @keyframes slideUp {
+    from {
+        transform: translateY(100%); /* Comienza desde abajo */
+        opacity: 0; /* Comienza invisible */
+    }
+    to {
+        transform: translateY(0); /* Termina en su posición original */
+        opacity: 1; /* Termina visible */
+    }
+}
+.efecto {
+  opacity: 0; /* Comienza invisible */
+  transition: opacity 0.5s ease-out; /* Transición suave para la opacidad */
+}
+/* Aplica la animación a la clase deseada */
+.elemento:hover .efecto {
+  opacity: 1;
+  animation: slideUp 0.5s ease-out; /* Duración de 0.5 segundos */
+
+}
+
+/*GELERIA DE IMAGEN*/
+.galeria .row{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(100px,1fr));
+
+}
+
+.galeria .col{
+  width: auto;
+}
